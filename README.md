@@ -73,6 +73,7 @@ Star 数最高、社区影响力最大，优先了解。
 | [openpencil](https://github.com/ZSeven-W/openpencil) | AI 原生开源矢量设计工具，支持并发 Agent 团队 | 5.4k | 🟡 部分可用 |
 | [archify](https://github.com/tt-a1i/archify) | 一句话生成架构图/时序图/流程图，导出自包含 HTML | 14.3k | 🟢 国内可用 |
 | [awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2) | GPT-Image2 工业级提示词引擎，470+ 案例模板 | 11.3k | 🔴 需代理 |
+| [DSH Explore](https://github.com/beacon-ai-labs/dsh-explore) | 在对话里搜互动作品，侧栏试玩 3D 场景，再用可编辑的提示词改编支持的作品 | 80 | 🟡 部分可用，预览需访问独立内容域名 |
 
 ---
 
